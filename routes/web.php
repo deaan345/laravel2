@@ -1,6 +1,7 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\EkskulController;
 
 Route::get('/beranda', function () {
     return view('index');
@@ -8,9 +9,8 @@ Route::get('/beranda', function () {
 Route::get('/profil', function () {
     return view('profil');
 });
-Route::get('/ekstra', function () {
-    return view('ekstrakulikuler');
-});
+
 Route::get('/galeri', function () {
     return view('galeri');
 });
+Route::get('/ekstrakulikuler', [EkskulController::class, 'index']);

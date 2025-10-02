@@ -1,102 +1,18 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="css/bs.min.css">
-  <title>Website Resmi SMKN 4 Tasikmalaya</title>
-</head>
-<body>
-  
 <x-header/>
 
     <div class="row my-5">
             <div class="col-12">
                 <h2>Ekstrakulikuler</h2>
-                <div class="row">
+                @foreach ($data as $item)
+                <div class="row"> b
                     <div class="col-4">
                         <div class="card">
                             <div class="card-header">
-                                <img width="100%" src="pramuka.jpeg" alt="" width="500%" height="200"> </div>
-                            <div class="card-body">Pramuka</div>
+                                <img width="100%" src="{{ $item->foto }}" alt="" width="500%" height="200"> </div>
+                            <div class="card-body">{{$item->nama_eskul}}</div>
                         </div>
                     </div>
-                    <div class="col-4">
-                        <div class="card">
-                            <div class="card-header">
-                                <img width="100%" src="badminton.jpg" alt="" width="500%" height="200"> </div>
-                            <div class="card-body">badminton</div>
-                        </div>
-                    </div>
-                    <div class="col-4">
-                        <div class="card">
-                            <div class="card-header">
-                                <img width="100%" src="basket.jpeg" alt="" width="500%" height="200"> </div>
-                            <div class="card-body">basket</div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="row my-5">
-            <div class="col-12">
-                <div class="row">
-                    <div class="col-4">
-                        <div class="card">
-                            <div class="card-header">
-                                <img width="100%" src="futsal.jpeg" alt="" width="500%" height="200"> </div>
-                            <div class="card-body">futsal</div>
-                        </div>
-                    </div>
-                    <div class="col-4">
-                        <div class="card">
-                            <div class="card-header">
-                                <img width="100%" src="irma.jpeg" alt="" width="500%" height="200"> </div>
-                            <div class="card-body">irma</div>
-                        </div>
-                    </div>
-                    <div class="col-4">
-                        <div class="card">
-                            <div class="card-header">
-                                <img width="100%" src="paskib.jpeg" alt="" width="500%" height="200"> </div>
-                            <div class="card-body">paskib</div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-         <div class="row my-5">
-            <div class="col-12">
-                <div class="row">
-                    <div class="col-4">
-                        <div class="card">
-                            <div class="card-header">
-                                <img width="100%" src="PerisaiDiri.webp" alt="" width="500%" height="200"> </div>
-                            <div class="card-body">perisaidiri</div>
-                        </div>
-                    </div>
-                    <div class="col-4">
-                        <div class="card">
-                            <div class="card-header">
-                                <img width="100%" src="pks.jpeg" alt="" width="500%" height="200"> </div>
-                            <div class="card-body">Pks</div>
-                        </div>
-                    </div>
-                    <div class="col-4">
-                        <div class="card">
-                            <div class="card-header">
-                                <img width="100%" src="pmr.jpeg" alt="" width="500%" height="200"> </div>
-                            <div class="card-body">pmr</div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-
-
+                    
 
     <!-- ====== Footer SMKN 4 Tasikmalaya ====== -->
 <footer class="bg-dark text-light pt-5 pb-3">
