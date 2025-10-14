@@ -9,119 +9,19 @@
 <body>
 <x-header/>
 
-    <div class="row my-5">
-            <div class="col-12">
-                <h2>Galeri</h2>
-                <div class="row">
-                    <div class="col-4">
-                        <div class="card">
-                            <div class="card-header">
-                                <img width="100%" src="baju psas.jpeg" alt="" width="500%" height="300"> </div>
-                        </div>
-                    </div>
-                    <div class="col-4 d-flex justify-content-end">
-                     <div class="card" style="width: 100%;">
-                      <div class="card-header">
-                       <img src="baju batik.jpeg" alt="" width="100%" height="300">
-                   </div>
-                  </div>
-                  </div>
-                     <div class="col-4 d-flex justify-content-end">
-                      <div class="card" style="width: 100%;">
-                        <div class="card-header">
-                         <img src="baju pramuka.jpeg" alt="" width="100%" height="300">
-                  </div>
-                  </div>
-                  </div>
-                  <div class="col-4 d-flex justify-content-end my-2">
-                      <div class="card" style="width: 100%;">
-                        <div class="card-header">
-                         <img src="baju or.jpeg" alt="" width="100%" height="300">
-                  </div>
-                  </div>
-                  </div>
-                  <div class="col-4 d-flex justify-content-end my-2">
-                      <div class="card" style="width: 100%;">
-                        <div class="card-header">
-                         <img src="baju rpl.jpeg" alt="" width="100%" height="300">
-                  </div>
-                  </div>
-                  </div>
-                  <div class="col-4 d-flex justify-content-end my-2">
-                      <div class="card" style="width: 100%;">
-                        <div class="card-header">
-                         <img src="baju tkj.jpeg" alt="" width="100%" height="300">
-                  </div>
-                  </div>
-                  </div>
-
-                  <div class="col-4 d-flex justify-content-end my-2">
-                      <div class="card" style="width: 100%;">
-                        <div class="card-header">
-                         <img src="baju toi.jpeg" alt="" width="100%" height="300">
-                  </div>
-                  </div>
-                  </div>
-                  <div class="col-4 d-flex justify-content-end my-2">
-                      <div class="card" style="width: 100%;">
-                        <div class="card-header">
-                         <img src="baju tsm.jpeg" alt="" width="100%" height="300">
-                  </div>
-                  </div>
-                  </div>
-                  <div class="col-4 d-flex justify-content-end my-2">
-                      <div class="card" style="width: 100%;">
-                        <div class="card-header">
-                         <img src="baju dkv.jpeg" alt="" width="100%" height="300">
-                  </div>
-                  </div>
-                  </div>
-                  <div class="col-4 d-flex justify-content-end my-2">
-                      <div class="card" style="width: 100%;">
-                        <div class="card-header">
-                         <img src="spmb rpl.jpeg" alt="" width="100%" height="300">
-                  </div>
-                  </div>
-                  </div>
-                  <div class="col-4 d-flex justify-content-end my-2">
-                      <div class="card" style="width: 100%;">
-                        <div class="card-header">
-                         <img src="spmb tkj.jpeg" alt="" width="100%" height="300">
-                  </div>
-                  </div>
-                  </div>
-                  <div class="col-4 d-flex justify-content-end my-2">
-                      <div class="card" style="width: 100%;">
-                        <div class="card-header">
-                         <img src="spmb tsm.jpeg" alt="" width="100%" height="300">
-                  </div>
-                  </div>
-                  </div>
-                  <div class="col-4 d-flex justify-content-end my-2">
-                      <div class="card" style="width: 100%;">
-                        <div class="card-header">
-                         <img src="spmb toi.jpeg" alt="" width="100%" height="300">
-                  </div>
-                  </div>
-                  </div>
-                  <div class="col-4 d-flex justify-content-end my-2">
-                      <div class="card" style="width: 100%;">
-                        <div class="card-header">
-                         <img src="spmb dkv.jpeg" alt="" width="100%" height="300">
-                  </div>
-                  </div>
-                  </div>
-                  <div class="col-4 d-flex justify-content-end my-2">
-                      <div class="card" style="width: 100%;">
-                        <div class="card-header">
-                         <img src="guru.jpeg" alt="" width="100%" height="300">
-                  </div>
-                  </div>
-                  </div>
-                  </div>
+ <div class="row g-4 justify-content-center">
+      @foreach($data as $item)
+        <div class="col-md-4 col-sm-5">
+          <div class="card">
+            <img src="{{ asset($item->foto) }}" class="card-img-top" 
+                 style="height:100%; max-width:auto;">
+          </div>
+        </div>
+      @endforeach
+    </div> 
 
 
-    <!-- ====== Footer SMKN 4 Tasikmalaya ====== -->
+   <!-- ====== Footer SMKN 4 Tasikmalaya ====== -->
 <footer class="bg-dark text-light pt-5 pb-3 my-5">
   <div class="container">
     <div class="row">
@@ -197,23 +97,7 @@
 
 <!-- Bootstrap Icons untuk ikon SNS -->
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
-                                                    </div>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div> 
-                        </div>
-                    </div>
-                </div>
-             </div>
 
-                </h2>
-            </div>
-          </div>
-    
 </body>
 </html>
-</body>
-</html>
+ 

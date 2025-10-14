@@ -1,20 +1,28 @@
-<x-header/>
+<x-header />
 
-    <div class="row my-5">
-            <div class="col-12">
-                <h2>Ekstrakulikuler</h2>
-                @foreach ($data as $item)
-                <div class="row"> b
-                    <div class="col-4">
-                        <div class="card">
-                            <div class="card-header">
-                                <img width="100%" src="{{ $item->foto }}" alt="" width="500%" height="200"> </div>
-                            <div class="card-body">{{$item->nama_eskul}}</div>
-                        </div>
-                    </div>
-                    
+ <!-- SECTION EKSTRAKURIKULER -->
+<section class="my-4">
+  <div class="container">
+    <h2 class="text-center mb-4 fw-bold">Ekstrakurikuler</h2>
+    
+    <div class="row g-4 justify-content-center">
+      @foreach($data as $item)
+        <div class="col-md-4 col-sm-6">
+          <div class="card h-100 shadow-sm">
+            <img src="{{ asset($item->foto) }}" class="card-img-top" alt="{{ $item->nama }}"
+                 style="height: 250px; object-fit: cover;">
+            <div class="card-body d-flex align-items-center justify-content-center">
+              <h5 class="card-title text-center mb-0">{{ $item->nama_eskul }}</h5>
+            </div>
+          </div>
+        </div>
+      @endforeach
+    </div>
+  </div>
+</section>
+<!-- TUTUP SECTION EKSTRAKURIKULER -->
 
-    <!-- ====== Footer SMKN 4 Tasikmalaya ====== -->
+<!-- ====== Footer SMKN 4 Tasikmalaya ====== -->
 <footer class="bg-dark text-light pt-5 pb-3">
   <div class="container">
     <div class="row">
@@ -48,7 +56,7 @@
         </div>
       </div>
 
-      <!-- SNS (Social Media) -->
+      <!-- SNS -->
       <div class="col-md-3 mb-4">
         <h5 class="fw-bold">Ikuti Kami</h5>
         <ul class="list-unstyled d-flex gap-3">
@@ -67,7 +75,7 @@
         </ul>
       </div>
 
-      <!-- Link Eksternal -->
+      <!-- Tautan Eksternal -->
       <div class="col-md-3 mb-4">
         <h5 class="fw-bold">Tautan Eksternal</h5>
         <ul class="list-unstyled">
@@ -81,32 +89,11 @@
 
     <hr class="border-light">
 
-    <!-- Copyright -->
     <div class="text-center">
       <small>&copy; 2025 SMKN 4 Tasikmalaya. All rights reserved.</small>
     </div>
   </div>
 </footer>
 
-<!-- Bootstrap Icons untuk ikon SNS -->
+<!-- Bootstrap Icons -->
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
-                                                    </div>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div> 
-                        </div>
-                    </div>
-                </div>
-             </div>
-
-                </h2>
-            </div>
-          </div>
-    </div>
-</body>
-</html>
-</body>
-</html>

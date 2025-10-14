@@ -10,7 +10,7 @@
   <div class="container">
     <div class="row">
       <div class="col-md-12">
-        <nav class="navbar navbar-expand-lg bg-body-tertiary shadow-lg">
+        <nav class="navbar navbar-expand-lg bg-body-tertiary my-4 shadow-lg rounded-3 navbar-light bg-light">
   <div class="container-fluid">
     <img src="https://upload.wikimedia.org/wikipedia/id/9/9e/Logo_SMK_Negeri_4_Tasikmalaya.png" alt="" width="50px" height="50px">
     <a class="navbar-brand" href="#">SMKN 4 Tasikmalaya</a>
@@ -20,21 +20,17 @@
     <div class="collapse navbar-collapse" id="navbarSupportedContent">
       <ul class="navbar-nav me-auto mb-2 mb-lg-0">
         <li class="nav-item">
-          <a class="nav-link {{ request()->is ("beranda") ? "active" : false}}" aria-current="page" href="/beranda">Beranda</a>
+          <a class="nav-link {{ request()->is ("beranda") ? "active" : false}}" aria-current="page" href="/">Beranda</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link {{ request()->is ("profil") ? "active" : false}}" aria-current="page" href="/profil">Profil Sekolah</a>
+          <a class="nav-link {{ request()->is ("profil") ? "active" : false}}" aria-current="page" href="/profil">Profil</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link {{ request()->is ("ekstra") ? "active" : false}}" aria-current="page" href="/ekstra">Ekstrakulikuler</a>
+          <a class="nav-link {{ request()->is ("ekstrakulikuler") ? "active" : false}}" aria-current="page" href="/ekstrakulikuler">Ekstrakulikuler</a>
         </li>
         <li class="nav-item">
           <a class="nav-link {{ request()->is ("galeri") ? "active" : false}}" aria-current="page" href="/galeri">Galeri</a>
         </li>
-      <form class="d-flex" role="search">
-        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
-        <button class="btn btn-outline-success" type="submit">Search</button>
-      </form>
     </div>
   </div>
 </nav>

@@ -1,5 +1,5 @@
 <!-- ====== Footer SMKN 4 Tasikmalaya ====== -->
-<footer class="bg-dark text-light pt-5 pb-3">
+<footer class="bg-dark text-light pt-5 pb-3 my-5">
   <div class="container">
     <div class="row">
 
@@ -74,23 +74,3 @@
 
 <!-- Bootstrap Icons untuk ikon SNS -->
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
-                                                    </div>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div> 
-                        </div>
-                    </div>
-                </div>
-             </div>
-
-                </h2>
-            </div>
-          </div>
-    </div>
-</body>
-</html>
-</body>
-</html>

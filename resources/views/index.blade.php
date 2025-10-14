@@ -11,12 +11,12 @@
 
     <!-- SECTION BERITA -->
 
-        <div class="row my-5">
+        <div class="row my-4">
             <div class="col-12">
-                <h2>Berita</h2>
+                <h2 class="text-center mb-4 fw-bold">Berita</h2>
                 <div class="row">
                     <div class="col-4">
-                        <div class="card">
+                        <div class="card shadow-sm">
                             <div class="card-header">
                                 <img width="100%" src="https://ruangatas.com/wp-content/uploads/2023/10/Picsart_23-10-12_16-15-19-734-scaled.jpg" alt=""> </div>
                             <div class="card-body">SMKN 4 Tasikmalaya Gelar Job Fair 2023, Harapkan Angka Pengangguran di Tasikmalaya Berkurang</div>
@@ -24,7 +24,7 @@
                         </div>
                     </div>
                     <div class="col-4">
-                        <div class="card">
+                        <div class="card shadow-sm">
                             <div class="card-header">
                                 <img width="100%" src="https://img.inews.co.id/media/600/files/networks/2024/10/07/e5a0d_penyuluhan.jpg" alt=""> </div>
                             <div class="card-body">Polsek Cibeureum Sosialisasikan Larangan Knalpot Brong dan Geng Motor di SMKN 4 Kota Tasikmalaya</div>
@@ -32,7 +32,7 @@
                         </div>
                     </div>
                     <div class="col-4">
-                        <div class="card">
+                        <div class="card shadow-sm">
                             <div class="card-header">
                                 <img width="100%" src="https://assets.jabarekspres.com/main/2024/05/WhatsApp-Image-2024-05-20-at-12.35.42-1200x675.webp" alt=""> </div>
                             <div class="card-body">Safety Riding Lab Astra Honda Resmi Hadir di SMKN 4 Tasikmalaya</div><br>
@@ -46,7 +46,7 @@
         <!-- TUTUP SECTION BERITA -->
 
      <!-- SECTION GALERI -->
-     <div class="row my-5">
+     <div class="row my-4">
             <div class="col-12">
                 <h2>Galeri</h2>
                 <div class="row">
@@ -119,33 +119,4 @@
          </div>
           
          <!-- TUTUP SECTION STATISTIK -->
-          <!-- SECTION TUTUP -->
-           <div class="row">
-            <div class="col-12">
-              <div class="row">
-                <div class="col-3">
-                  Alamat Sekolah
-                </div>
-                <div class="col-3">
-                  peta google map
-                </div>
-                <div class="col-3">
-                  SMS
-                </div>
-                <div class="col-3">
-                  Link external
-                </div>
-                <div>
-                  <div class="row">
-                    <div class="kol12">
-                      &copy 
-                    </div>
-                  </div>
-                 </div>
-                </div>
-              </div>
-            </div>
-           </div>
-          </div>
-       <!-- tutup section -->
     <x-footer/>
