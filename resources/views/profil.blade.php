@@ -12,7 +12,7 @@
   <x-header />
 
   <!-- Sejarah -->
-<div class="container my-5">
+<div class="container my-4">
   <div class="row justify-content-center">
     <div class="col-md-15">
       <div class="card shadow-sm">
@@ -78,54 +78,54 @@
 
  <div class="container my-5">
   <div class="row justify-content-center">
-    <div class="col-md-8">
+    <div class="col-md-15">
       <h3 class="mb-4">Identitas <span class="text-primary">Sekolah</span></h3>
       <div class="card shadow-sm">
         <div class="card-body">
           <table class="table table-borderless mb-0">
             <tbody>
               <tr>
-                <th scope="row" style="width: 35%;">Nama Sekolah</th>
+                <td scope="row">Nama Sekolah</td>
                 <td>:</td>
                 <td>SMKN 4 TASIKMALAYA</td>
               </tr>
               <tr>
-                <th scope="row">NPSN</th>
+                <td scope="row">NPSN</td>
                 <td>:</td>
                 <td>20276063</td>
               </tr>
               <tr>
-                <th scope="row">Alamat</th>
+                <td scope="row">Alamat</td>
                 <td>:</td>
                 <td>Jl Depok RT 02 RW 05, Kelurahan Sukamenak, Kecamatan Purbaratu, Kota Tasikmalaya, Provinsi Jawa Barat</td>
               </tr>
               <tr>
-                <th scope="row">Telp/faks</th>
+                <td scope="row">Telp/faks</td>
                 <td>:</td>
                 <td>(0265) 7528981</td>
               </tr>
               <tr>
-                <th scope="row">Email</th>
+                <td scope="row">Email</td>
                 <td>:</td>
                 <td>info@smkn4-tsm.sch.id</td>
               </tr>
               <tr>
-                <th scope="row">Tahun Berdiri/Beroperasi</th>
+                <td scope="row">Tahun Berdiri/Beroperasi</td>
                 <td>:</td>
                 <td>2010</td>
               </tr>
               <tr>
-                <th scope="row">Nomor SK Pendirian</th>
+                <td scope="row">Nomor SK Pendirian</td>
                 <td>:</td>
                 <td>420/9/SK-BPPT/2012</td>
               </tr>
               <tr>
-                <th scope="row">Tanggal SK Pendirian</th>
+                <td scope="row">Tanggal SK Pendirian</td>
                 <td>:</td>
                 <td>06 Februari 2012</td>
               </tr>
               <tr>
-                <th scope="row">Kepemilikan</th>
+                <td scope="row">Kepemilikan</td>
                 <td>:</td>
                 <td>Pemerintah Daerah</td>
               </tr>
